@@ -2876,6 +2876,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 135.89) (xy 99.06 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f7aeeb6-c822-4fc8-a1b2-9ce47ca720c4")
+	)
+	(wire
+		(pts
 			(xy 176.53 124.46) (xy 190.5 124.46)
 		)
 		(stroke
@@ -3003,6 +3013,16 @@
 			(type default)
 		)
 		(uuid "6a8eff00-a55a-4eab-bce2-ece34c1c8110")
+	)
+	(wire
+		(pts
+			(xy 176.53 157.48) (xy 190.5 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70b26072-a3b3-4553-bb26-b6b166ecab19")
 	)
 	(wire
 		(pts
@@ -3394,6 +3414,16 @@
 		)
 		(uuid "05a0dedc-c35f-4391-94d0-29b64f606cc4")
 	)
+	(label "3V3_ESP32"
+		(at 190.5 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0628e878-c574-4240-ab89-632e7ebaa75f")
+	)
 	(label "LCD2_DC"
 		(at 158.75 93.98 0)
 		(effects
@@ -3603,6 +3633,16 @@
 			(justify left bottom)
 		)
 		(uuid "761870b8-700a-4002-becf-b28e90992c27")
+	)
+	(label "3V3_ESP32"
+		(at 99.06 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7db37c4e-f101-4c4f-b87c-913386bb8b5a")
 	)
 	(label "RADIO_DIO0"
 		(at 124.46 144.78 0)
@@ -5363,7 +5403,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "894791ca-964a-4330-a0a9-f4e0d041ce89")
 		(property "Reference" "#PWR014"
 			(at 99.06 133.35 0)
@@ -5377,7 +5416,7 @@
 			)
 		)
 		(property "Value" "GND3"
-			(at 96.52 133.3499 90)
+			(at 99.06 132.334 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
