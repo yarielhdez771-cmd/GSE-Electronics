@@ -5,400 +5,14 @@
 	(uuid "8764e35c-d0b3-49a9-b709-718d455b952b")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Analog_ADC:HX711"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 5.08 21.59 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "HX711"
-				(at 7.62 19.05 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
-				(at 3.81 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://web.archive.org/web/20220615044707/https://akizukidenshi.com/download/ds/avia/hx711.pdf"
-				(at 3.81 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "24-bit Analog-to-Digital Converter (ADC) for Weight Scales, SOIC-16 (SOP-16)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "load-cell 24-bits"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*SO*3.9x9.9mm*P1.27mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "HX711_0_1"
-				(rectangle
-					(start -10.16 17.78)
-					(end 10.16 -17.78)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "HX711_1_1"
-				(pin power_in line
-					(at -2.54 20.32 270)
-					(length 2.54)
-					(name "VSUP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 12.7 0)
-					(length 2.54)
-					(name "BASE"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -12.7 10.16 0)
-					(length 2.54)
-					(name "AVDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 7.62 0)
-					(length 2.54)
-					(name "VFB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -20.32 90)
-					(length 2.54)
-					(name "AGND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 -15.24 0)
-					(length 2.54)
-					(name "VBG"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -2.54 0)
-					(length 2.54)
-					(name "INA-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 0 0)
-					(length 2.54)
-					(name "INA+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -10.16 0)
-					(length 2.54)
-					(name "INB-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -7.62 0)
-					(length 2.54)
-					(name "INB+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 12.7 5.08 180)
-					(length 2.54)
-					(name "PD_SCK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 7.62 180)
-					(length 2.54)
-					(name "DOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 0 180)
-					(length 2.54)
-					(name "XO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 -2.54 180)
-					(length 2.54)
-					(name "XI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 12.7 -10.16 180)
-					(length 2.54)
-					(name "RATE"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 2.54 20.32 270)
-					(length 2.54)
-					(name "DVDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Arduino_UNO_R2_1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "A2"
-				(at 1.27 23.495 0)
+			(property "Reference" "A1"
+				(at -6.35 24.765 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -410,7 +24,7 @@
 				)
 			)
 			(property "Value" "Arduino_UNO_R2"
-				(at 53.34 0.5716 0)
+				(at 32.258 24.638 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -491,7 +105,7 @@
 			)
 			(symbol "Arduino_UNO_R2_1_1_1"
 				(pin power_in line
-					(at -25.4 -20.32 270)
+					(at -3.81 -22.86 270)
 					(length 2.54)
 					(name "A0"
 						(effects
@@ -509,25 +123,7 @@
 					)
 				)
 				(pin power_in line
-					(at -6.35 -20.32 270)
-					(length 2.54)
-					(name "A0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -12.7 -20.32 270)
+					(at -11.43 -22.86 270)
 					(length 2.54)
 					(name "VIN"
 						(effects
@@ -545,7 +141,7 @@
 					)
 				)
 				(pin power_in line
-					(at -3.81 -20.32 270)
+					(at 0 -22.86 270)
 					(length 2.54)
 					(name "A1"
 						(effects
@@ -563,7 +159,7 @@
 					)
 				)
 				(pin power_in line
-					(at -15.24 -20.32 270)
+					(at -15.24 -22.86 270)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -581,7 +177,7 @@
 					)
 				)
 				(pin power_in line
-					(at 20.32 21.59 90)
+					(at 21.59 22.86 90)
 					(length 2.54)
 					(name "D2"
 						(effects
@@ -599,7 +195,7 @@
 					)
 				)
 				(pin power_in line
-					(at -17.78 -20.32 270)
+					(at -19.05 -22.86 270)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -617,7 +213,7 @@
 					)
 				)
 				(pin power_in line
-					(at 17.78 21.59 90)
+					(at 17.78 22.86 90)
 					(length 2.54)
 					(name "D3"
 						(effects
@@ -635,7 +231,7 @@
 					)
 				)
 				(pin power_in line
-					(at -20.32 -20.32 270)
+					(at -22.86 -22.86 270)
 					(length 2.54)
 					(name "+5V"
 						(effects
@@ -653,7 +249,7 @@
 					)
 				)
 				(pin power_in line
-					(at 15.24 21.59 90)
+					(at 13.97 22.86 90)
 					(length 2.54)
 					(name "D4"
 						(effects
@@ -671,7 +267,7 @@
 					)
 				)
 				(pin power_in line
-					(at 12.7 21.59 90)
+					(at 10.16 22.86 90)
 					(length 2.54)
 					(name "D5"
 						(effects
@@ -689,7 +285,7 @@
 					)
 				)
 				(pin power_in line
-					(at -22.86 -20.32 270)
+					(at -26.67 -22.86 270)
 					(length 2.54)
 					(name "3V3"
 						(effects
@@ -707,7 +303,7 @@
 					)
 				)
 				(pin power_in line
-					(at 10.16 21.59 90)
+					(at 6.35 22.86 90)
 					(length 2.54)
 					(name "D6"
 						(effects
@@ -725,7 +321,7 @@
 					)
 				)
 				(pin power_in line
-					(at 7.62 21.59 90)
+					(at 2.54 22.86 90)
 					(length 2.54)
 					(name "D7"
 						(effects
@@ -743,7 +339,7 @@
 					)
 				)
 				(pin power_in line
-					(at 49.53 -19.05 0)
+					(at 49.53 -17.78 0)
 					(length 2.54)
 					(name "D50"
 						(effects
@@ -779,7 +375,7 @@
 					)
 				)
 				(pin power_in line
-					(at 5.08 21.59 90)
+					(at -1.27 22.86 90)
 					(length 2.54)
 					(name "D8"
 						(effects
@@ -797,7 +393,7 @@
 					)
 				)
 				(pin power_in line
-					(at 2.54 21.59 90)
+					(at -5.08 22.86 90)
 					(length 2.54)
 					(name "D9"
 						(effects
@@ -815,7 +411,7 @@
 					)
 				)
 				(pin power_in line
-					(at 49.53 19.05 0)
+					(at 50.8 19.05 0)
 					(length 2.54)
 					(name "D22"
 						(effects
@@ -833,7 +429,7 @@
 					)
 				)
 				(pin power_in line
-					(at 49.53 16.51 0)
+					(at 50.8 15.24 0)
 					(length 2.54)
 					(name "D23"
 						(effects
@@ -851,7 +447,7 @@
 					)
 				)
 				(pin power_in line
-					(at 49.53 -16.51 0)
+					(at 49.53 -13.97 0)
 					(length 2.54)
 					(name "D52"
 						(effects
@@ -861,6 +457,355 @@
 						)
 					)
 					(number "52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Conn_01x04_1"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J2"
+				(at 2.54 1.2701 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Igniter"
+				(at 2.54 -1.2699 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_1_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Conn_01x04_2"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J1"
+				(at 2.54 1.2701 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Pressure Transducer"
+				(at 2.54 -1.2699 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_2_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "Signal"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1070,6 +1015,286 @@
 					(at -5.08 -5.08 0)
 					(length 3.81)
 					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "HX711_2"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U4"
+				(at 5.08 21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "HX711"
+				(at 7.62 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 3.81 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "load-cell 24-bits"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*SO*3.9x9.9mm*P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "HX711_2_0_1"
+				(rectangle
+					(start -12.7 7.62)
+					(end 12.7 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "HX711_2_1_1"
+				(pin input line
+					(at 12.7 3.81 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 1.27 180)
+					(length 2.54)
+					(name "A-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -6.35 180)
+					(length 2.54)
+					(name "B+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 1.27 0)
+					(length 2.54)
+					(name "DT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 3.81 180)
+					(length 2.54)
+					(name "E-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -3.81 180)
+					(length 2.54)
+					(name "B-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 -1.27 0)
+					(length 2.54)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 6.35 180)
+					(length 2.54)
+					(name "E+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -1.27 180)
+					(length 2.54)
+					(name "A+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 -3.81 0)
+					(length 2.54)
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2021,7 +2246,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Relay_SPDT_1"
+		(symbol "Relay_SPDT_2"
 			(pin_names
 				(hide yes)
 			)
@@ -2030,20 +2255,22 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "NO"
+			(property "Reference" "yhg"
 				(at -15.24 0 90)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "Relay_SPDT"
+			(property "Value" ""
 				(at -12.7 0 90)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2073,7 +2300,7 @@
 					)
 				)
 			)
-			(property "Description" "Relay SPDT, monostable, EN50005"
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2106,21 +2333,7 @@
 					)
 				)
 			)
-			(symbol "Relay_SPDT_1_0_0"
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Relay_SPDT_1_0_1"
+			(symbol "Relay_SPDT_2_0_1"
 				(rectangle
 					(start -10.16 5.08)
 					(end 10.16 -5.08)
@@ -2130,101 +2343,6 @@
 					)
 					(fill
 						(type background)
-					)
-				)
-				(rectangle
-					(start -8.255 1.905)
-					(end -1.905 -1.905)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 -1.905) (xy -2.54 1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 5.08) (xy -5.08 1.905)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -5.08) (xy -5.08 -1.905)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 0) (xy 0 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.905 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
 					)
 				)
 				(polyline
@@ -2239,84 +2357,12 @@
 						(type outline)
 					)
 				)
-				(polyline
-					(pts
-						(xy 3.175 0) (xy 3.81 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 3.175 3.81)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 5.08 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 			)
-			(symbol "Relay_SPDT_1_1_1"
+			(symbol "Relay_SPDT_2_1_1"
 				(pin passive line
-					(at -5.08 7.62 270)
+					(at -10.16 0 180)
 					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -7.62 90)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -7.62 90)
-					(length 2.54)
-					(name "COM"
+					(name "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2332,9 +2378,27 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 7.62 270)
+					(at 10.16 0 0)
 					(length 2.54)
 					(name "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 2.54 180)
+					(length 2.54)
+					(name "A1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2350,7 +2414,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 7.62 270)
+					(at -10.16 -2.54 180)
 					(length 2.54)
 					(name "14"
 						(effects
@@ -2360,6 +2424,42 @@
 						)
 					)
 					(number "NO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 2.54 0)
+					(length 2.54)
+					(name "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "Signal"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -2.54 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2723,51 +2823,321 @@
 			(embedded_fonts no)
 		)
 	)
-	(junction
-		(at 101.6 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "08b427e0-3d8d-4389-a64e-cad433db68eb")
+	(text "5V\n"
+		(exclude_from_sim no)
+		(at 78.486 86.614 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1fbdd107-833d-4e48-a954-4f91682ba08c")
+	)
+	(text "8V\n"
+		(exclude_from_sim no)
+		(at 78.232 123.444 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "69aab1c0-0f74-4bc1-bc09-8aa010ceb31a")
+	)
+	(text "8V"
+		(exclude_from_sim no)
+		(at 78.74 46.228 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6b419b79-21de-4b9e-b8a2-c6a7e052c957")
+	)
+	(text "8V"
+		(exclude_from_sim no)
+		(at 78.486 65.024 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "784bc66b-e3fd-4b03-a361-ba874fd9e63b")
+	)
+	(text "8V"
+		(exclude_from_sim no)
+		(at 78.232 105.918 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f12d06f9-d3e9-43d8-85ea-30bd47e1fd6c")
 	)
 	(junction
-		(at 52.07 91.44)
+		(at 40.64 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09c3dc70-30cd-44d8-8c63-4f24cd21e67e")
+	)
+	(junction
+		(at 49.53 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "162ac990-1b8a-484c-bb7e-daa9daac8495")
 	)
+	(junction
+		(at 40.64 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "24213c05-5c6e-4327-8acb-60079894ed09")
+	)
+	(junction
+		(at 40.64 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "57109ff4-f07e-4048-9ba6-a7ad3a3c3f66")
+	)
+	(junction
+		(at 142.24 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ac0c915-d18e-4db0-8079-78d2484d770c")
+	)
+	(junction
+		(at 86.36 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "76745a1e-d36b-40ad-9174-b564fd2f0727")
+	)
+	(junction
+		(at 52.07 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8346134d-fc09-4c95-98cf-da799ab8791b")
+	)
+	(junction
+		(at 40.64 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa725235-171a-45e5-b6ce-3eed4acb4898")
+	)
+	(junction
+		(at 40.64 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae6ed3da-1ca1-4b25-af80-d549d087f5ab")
+	)
+	(junction
+		(at 102.87 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca2d47f9-d595-4b3d-84f5-d68ab71e0f25")
+	)
+	(junction
+		(at 40.64 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e772650b-f114-41cb-be58-1fb7db1cd90d")
+	)
+	(junction
+		(at 40.64 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "efb348b9-3301-4b2a-9f47-d758ca4063a7")
+	)
 	(wire
 		(pts
-			(xy 101.6 91.44) (xy 102.87 91.44)
+			(xy 40.64 66.04) (xy 46.99 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "212a87ba-c532-4b7f-83e5-f486107a343c")
+		(uuid "078472ea-b190-45b6-b1ae-0f36c7914094")
 	)
 	(wire
 		(pts
-			(xy 46.99 165.1) (xy 55.88 165.1)
+			(xy 86.36 147.32) (xy 86.36 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4c7027e5-1a1f-4033-9c95-b7b2ee4b06e8")
+		(uuid "124dae8f-2637-44e2-9aa2-6bce09cc301c")
 	)
 	(wire
 		(pts
-			(xy 46.99 186.69) (xy 55.88 186.69)
+			(xy 40.64 124.46) (xy 46.99 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a0cae541-ece2-43b2-acfa-53ea9d714568")
+		(uuid "1a93fd49-bf0a-4ac0-b180-fb79abd70269")
 	)
 	(wire
 		(pts
-			(xy 26.67 88.9) (xy 30.48 88.9)
+			(xy 102.87 156.21) (xy 104.14 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bd49574-e9b8-4a0b-a0eb-4299dba6f5f1")
+	)
+	(wire
+		(pts
+			(xy 74.93 147.32) (xy 86.36 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "209803b8-7bfd-4255-9791-5770e110a96f")
+	)
+	(wire
+		(pts
+			(xy 86.36 156.21) (xy 102.87 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22bf60ec-df2f-478d-9c8e-ce3593cd9490")
+	)
+	(wire
+		(pts
+			(xy 52.07 181.61) (xy 40.64 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e85841c-305b-49ac-9720-b9bc99ef1e09")
+	)
+	(wire
+		(pts
+			(xy 40.64 22.86) (xy 40.64 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f56a866-4e90-43cd-b662-6caa8ae0d3e4")
+	)
+	(wire
+		(pts
+			(xy 74.93 124.46) (xy 105.41 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3132429a-4938-4f3f-83de-7a1e3671d747")
+	)
+	(wire
+		(pts
+			(xy 144.78 24.13) (xy 142.24 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e088eb8-3dfd-404e-88bc-857b6c972784")
+	)
+	(wire
+		(pts
+			(xy 40.64 46.99) (xy 46.99 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44c718f4-4361-4fd9-8f16-19cf198e056b")
+	)
+	(wire
+		(pts
+			(xy 74.93 46.99) (xy 105.41 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "538cddf7-2653-49cf-a33b-2e0c6c54a7a3")
+	)
+	(wire
+		(pts
+			(xy 40.64 97.79) (xy 36.83 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "590db44b-9dec-4bb3-8bdb-39808c1c99b7")
+	)
+	(wire
+		(pts
+			(xy 46.99 106.68) (xy 40.64 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d1fdf5e-a471-4de6-b69a-b9d5596b57e4")
+	)
+	(wire
+		(pts
+			(xy 74.93 66.04) (xy 105.41 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63b1cc7f-0637-464b-a2d3-2410c5008466")
+	)
+	(wire
+		(pts
+			(xy 74.93 87.63) (xy 105.41 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63fbaddb-70cd-460c-b72f-c9c0b6cf303c")
+	)
+	(wire
+		(pts
+			(xy 130.81 24.13) (xy 142.24 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ad23587-7ff6-4eb3-aede-85137e27c279")
+	)
+	(wire
+		(pts
+			(xy 40.64 87.63) (xy 46.99 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d361987-4bf1-4d96-a22b-70f70c4edc40")
+	)
+	(wire
+		(pts
+			(xy 86.36 147.32) (xy 86.36 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3c8f9ef-d957-4ba3-8984-585529a3c106")
+	)
+	(wire
+		(pts
+			(xy 22.86 97.79) (xy 26.67 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2777,7 +3147,17 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 91.44) (xy 53.34 91.44)
+			(xy 97.79 27.94) (xy 104.14 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bacc4d0b-36fa-4b3d-b62f-64b117b0697b")
+	)
+	(wire
+		(pts
+			(xy 49.53 66.04) (xy 50.8 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2785,9 +3165,249 @@
 		)
 		(uuid "bd8f49ae-295c-4841-aa5b-95c4a9d9ce8d")
 	)
+	(wire
+		(pts
+			(xy 40.64 97.79) (xy 40.64 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf814ae1-0323-4c73-b184-aae80efd6d7c")
+	)
+	(wire
+		(pts
+			(xy 40.64 147.32) (xy 46.99 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caabe7cb-c7e6-4709-a733-8f6d38481b0e")
+	)
+	(wire
+		(pts
+			(xy 77.47 22.86) (xy 40.64 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc66173c-d6bc-4299-a952-9190892e4c60")
+	)
+	(wire
+		(pts
+			(xy 74.93 106.68) (xy 105.41 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4d3ebe0-44d0-4f7f-a269-56e4d334bfc8")
+	)
+	(wire
+		(pts
+			(xy 86.36 135.89) (xy 118.11 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0f36222-d302-4d1b-a5e1-4192be381952")
+	)
+	(label "RADIO_CS"
+		(at 227.33 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0535f726-af48-485c-bab2-be4c141d4362")
+	)
+	(label "IGN_VCC"
+		(at 104.14 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "078d4dc0-ab3e-465a-abb4-bbe2c6bca257")
+	)
+	(label "SERVO_QD_PW"
+		(at 208.28 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1767be9e-8080-4659-b3c6-8b7c5cc87644")
+	)
+	(label "HX711_DATA"
+		(at 270.51 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2574e12c-28fa-4a2c-8c1f-80414ba762fd")
+	)
+	(label "SERVO_ROCK.OX_PWM"
+		(at 204.47 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "37afc6a2-4d40-48ca-a005-5df15a707aa9")
+	)
+	(label "SERVO_PURGE_PWM"
+		(at 212.09 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "465e3e8b-290b-4ca8-808d-b008213d4015")
+	)
+	(label "RADIO_MOSI"
+		(at 270.51 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d275e5f-ffc6-4e03-b4ed-12dd6481a9dd")
+	)
+	(label "SERVO_ROCK.FUEL_PWM"
+		(at 200.66 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5230b8c5-8080-492b-8bac-77de2b85a7c7")
+	)
+	(label "SERVO_FILL_PWM"
+		(at 215.9 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "59af7239-81af-4ab8-a158-fc8f168dbe38")
+	)
+	(label "HX711_CLOCK"
+		(at 270.51 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6d5631ee-e484-43ea-84d3-9a83201dc91b")
+	)
+	(label "RELAY_NC"
+		(at 130.81 24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "75fac207-639b-4b3d-91d7-7025f1fc19c3")
+	)
+	(label "RADIO_RST"
+		(at 219.71 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "994f058d-d61d-42f3-a568-16b9494b7973")
+	)
+	(label "PRESSURE_SIGNAL"
+		(at 205.74 165.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a886c76f-560f-43ee-af0f-578e45ee41c5")
+	)
+	(label "RADIO_SCK"
+		(at 270.51 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae67f477-d3c2-4381-b966-edd349273fdf")
+	)
+	(label "RADIO_MISO"
+		(at 270.51 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c0fa84cc-0528-4826-9fe4-a561d1ef7a27")
+	)
+	(label "RADIO_G0"
+		(at 223.52 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4547838-dbe2-4ddd-8c68-d399b74ad2ba")
+	)
+	(label "MEGA_3V3"
+		(at 179.07 157.48 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d2e5a9e8-0504-4c95-877d-464481ad4c09")
+	)
+	(label "MEGA_5V"
+		(at 182.88 157.48 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "daa05016-ae68-4b75-ba35-c5f3e98f8749")
+	)
+	(label "BATTERY_SEN"
+		(at 201.93 165.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e635f2be-fa62-4130-a124-d6011ea481d3")
+	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 91.44 165.1 90)
+		(at 49.53 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2797,7 +3417,7 @@
 		(dnp no)
 		(uuid "04cac4ad-3d6b-4faa-8648-1119fb317b27")
 		(property "Reference" "#PWR013"
-			(at 95.25 165.1 0)
+			(at 53.34 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2808,7 +3428,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 84.836 169.672 90)
+			(at 42.926 111.252 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2819,7 +3439,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 165.1 0)
+			(at 49.53 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2830,7 +3450,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 165.1 0)
+			(at 49.53 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2841,7 +3461,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 91.44 165.1 0)
+			(at 49.53 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2865,7 +3485,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 101.6 113.03 90)
+		(at 49.53 46.99 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2875,7 +3495,7 @@
 		(dnp no)
 		(uuid "066f4b09-cbf6-49b0-b2d6-e9d808d7160e")
 		(property "Reference" "#PWR07"
-			(at 105.41 113.03 0)
+			(at 53.34 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2886,7 +3506,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 94.996 117.602 90)
+			(at 42.926 51.562 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2897,7 +3517,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 113.03 0)
+			(at 49.53 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2908,7 +3528,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 113.03 0)
+			(at 49.53 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2919,7 +3539,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 101.6 113.03 0)
+			(at 49.53 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2942,100 +3562,9 @@
 		)
 	)
 	(symbol
-		(lib_name "Relay_SPDT_1")
-		(lib_id "Relay:Relay_SPDT")
-		(at 196.85 71.12 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0e31795f-169d-4efb-a6a8-c81effbc6b1b")
-		(property "Reference" "NO1"
-			(at 196.85 55.88 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Relay_SPDT"
-			(at 196.85 58.42 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 195.58 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 196.85 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Relay SPDT, monostable, EN50005"
-			(at 196.85 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A1"
-			(uuid "c19c729d-2612-4e1d-9853-6fd84611e9ef")
-		)
-		(pin "A2"
-			(uuid "c2760ab1-8045-423b-aeaf-54fba726ca16")
-		)
-		(pin "COM"
-			(uuid "418b8200-cd65-4383-88fa-2d8a3b5812f7")
-		)
-		(pin "NC"
-			(uuid "2094a021-603f-49c6-9440-eb08d063d349")
-		)
-		(pin "NO"
-			(uuid "95655438-ab26-409b-8eba-c26df63b8b6d")
-		)
-		(instances
-			(project "RedBox"
-				(path "/8764e35c-d0b3-49a9-b709-718d455b952b"
-					(reference "NO1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "LM2596S-3.3_1")
 		(lib_id "Regulator_Switching:LM2596S-3.3")
-		(at 64.77 110.49 0)
+		(at 62.23 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3046,7 +3575,7 @@
 		(fields_autoplaced yes)
 		(uuid "14d3467b-df0c-4ffa-bbbd-1ec1ffa08223")
 		(property "Reference" "U7"
-			(at 64.77 100.33 0)
+			(at 62.23 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3056,7 +3585,7 @@
 			)
 		)
 		(property "Value" "LM2596S"
-			(at 64.77 102.87 0)
+			(at 62.23 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3066,7 +3595,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
-			(at 66.04 116.84 0)
+			(at 63.5 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3079,7 +3608,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2596.pdf"
-			(at 64.77 110.49 0)
+			(at 62.23 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3090,7 +3619,7 @@
 			)
 		)
 		(property "Description" "3.3V 3A Step-Down Voltage Regulator, TO-263"
-			(at 64.77 110.49 0)
+			(at 62.23 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3123,7 +3652,7 @@
 	)
 	(symbol
 		(lib_id "RF_Module:RFM95W-868S2")
-		(at 198.12 30.48 270)
+		(at 198.12 45.72 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3134,7 +3663,7 @@
 		(fields_autoplaced yes)
 		(uuid "177a439f-43f0-451e-9ce8-137df2a1c99a")
 		(property "Reference" "U5"
-			(at 209.55 30.4799 90)
+			(at 209.55 45.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3145,7 +3674,7 @@
 			)
 		)
 		(property "Value" "RFM95W-868S2"
-			(at 209.55 33.0199 90)
+			(at 209.55 48.2599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3156,7 +3685,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 240.03 -53.34 0)
+			(at 240.03 -38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3167,7 +3696,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.hoperf.com/data/upload/portal/20181127/5bfcbea20e9ef.pdf"
-			(at 240.03 -53.34 0)
+			(at 240.03 -38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3178,7 +3707,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 198.12 30.48 0)
+			(at 198.12 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3226,7 +3755,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Switching:XL4015")
-		(at 101.6 140.97 0)
+		(at 114.3 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3237,7 +3766,7 @@
 		(fields_autoplaced yes)
 		(uuid "2fddfa8a-04d7-46fd-8184-cba7a412831a")
 		(property "Reference" "U2"
-			(at 101.6 130.81 0)
+			(at 114.3 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3246,8 +3775,8 @@
 				)
 			)
 		)
-		(property "Value" "Voltage Reader"
-			(at 101.6 133.35 0)
+		(property "Value" "Voltage Reader (Press. Transducer)"
+			(at 114.3 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3257,7 +3786,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
-			(at 123.19 148.59 0)
+			(at 135.89 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3268,7 +3797,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.xlsemi.net/datasheet/XL4015%20datasheet-English.pdf"
-			(at 101.6 140.97 0)
+			(at 114.3 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3279,7 +3808,7 @@
 			)
 		)
 		(property "Description" "5A 180kHz 36V Buck DC to DC Converter"
-			(at 101.6 140.97 0)
+			(at 114.3 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3316,7 +3845,7 @@
 	(symbol
 		(lib_name "LM2596S-3.3_1")
 		(lib_id "Regulator_Switching:LM2596S-3.3")
-		(at 114.3 110.49 0)
+		(at 62.23 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3327,7 +3856,7 @@
 		(fields_autoplaced yes)
 		(uuid "33003583-362e-474c-bd21-ea1d3feae9f5")
 		(property "Reference" "U9"
-			(at 114.3 100.33 0)
+			(at 62.23 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3337,7 +3866,7 @@
 			)
 		)
 		(property "Value" "LM2596S"
-			(at 114.3 102.87 0)
+			(at 62.23 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3347,7 +3876,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
-			(at 115.57 116.84 0)
+			(at 63.5 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3360,7 +3889,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2596.pdf"
-			(at 114.3 110.49 0)
+			(at 62.23 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3371,7 +3900,7 @@
 			)
 		)
 		(property "Description" "3.3V 3A Step-Down Voltage Regulator, TO-263"
-			(at 114.3 110.49 0)
+			(at 62.23 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3405,7 +3934,7 @@
 	(symbol
 		(lib_name "LM2596S-3.3_1")
 		(lib_id "Regulator_Switching:LM2596S-3.3")
-		(at 104.14 162.56 0)
+		(at 62.23 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3416,7 +3945,7 @@
 		(fields_autoplaced yes)
 		(uuid "35079bbf-34ac-458e-969a-bf341425aae0")
 		(property "Reference" "U12"
-			(at 104.14 152.4 0)
+			(at 62.23 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3426,7 +3955,7 @@
 			)
 		)
 		(property "Value" "LM2596S"
-			(at 104.14 154.94 0)
+			(at 62.23 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3436,7 +3965,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
-			(at 105.41 168.91 0)
+			(at 63.5 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3449,7 +3978,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2596.pdf"
-			(at 104.14 162.56 0)
+			(at 62.23 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3460,7 +3989,7 @@
 			)
 		)
 		(property "Description" "3.3V 3A Step-Down Voltage Regulator, TO-263"
-			(at 104.14 162.56 0)
+			(at 62.23 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3492,8 +4021,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:XL4015")
-		(at 64.77 140.97 0)
+		(lib_name "HX711_2")
+		(lib_id "Analog_ADC:HX711")
+		(at 254 59.69 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3502,29 +4032,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "49a3282e-4a21-42e3-9748-270bcc0dfdde")
-		(property "Reference" "U1"
-			(at 64.77 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Voltage Reader"
-			(at 64.77 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
-			(at 86.36 148.59 0)
+		(uuid "3b0dd34e-8e19-444f-a23d-c4f9eaa752eb")
+		(property "Reference" "U13"
+			(at 275.59 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3534,77 +4044,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.xlsemi.net/datasheet/XL4015%20datasheet-English.pdf"
-			(at 64.77 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "5A 180kHz 36V Buck DC to DC Converter"
-			(at 64.77 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "9af2ab10-e261-4fd6-bb85-65eeecaae9e2")
-		)
-		(pin "5"
-			(uuid "d4cf3d59-294e-4b2a-b86e-b72f144d148f")
-		)
-		(pin "2"
-			(uuid "3343997f-ef72-4f71-a5fb-429d259573b1")
-		)
-		(pin "1"
-			(uuid "d32fcd44-2a80-4991-9144-45bc79033df4")
-		)
-		(pin "4"
-			(uuid "5a66ac74-2606-4101-9f2d-79798943faf5")
-		)
-		(instances
-			(project "RedBox"
-				(path "/8764e35c-d0b3-49a9-b709-718d455b952b"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+BATT")
-		(at 101.6 91.44 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4bf8a1e5-bd5c-4da5-88e2-3fdf55cf2447")
-		(property "Reference" "#PWR010"
-			(at 105.41 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+BATT"
-			(at 96.52 91.44 0)
+		(property "Value" "HX711"
+			(at 273.05 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3615,7 +4056,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 91.44 0)
+			(at 255.27 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3626,7 +4067,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 91.44 0)
+			(at 252.73 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3636,8 +4077,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 101.6 91.44 0)
+		(property "Description" ""
+			(at 254 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3646,14 +4087,41 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "2"
+			(uuid "59007f81-f9d4-4e97-a568-845d67b18975")
+		)
+		(pin "2"
+			(uuid "5919af9e-2b84-4386-bca8-8d7c8d2d91be")
 		)
 		(pin "1"
-			(uuid "4b6aa80d-2b4d-4ddc-8c19-e3514f5cf617")
+			(uuid "9cc94f3f-23b5-45e9-a7e4-5a58605ea730")
+		)
+		(pin "2"
+			(uuid "70f156d6-3c02-4815-bc2a-4e81bf1006b3")
+		)
+		(pin "3"
+			(uuid "ec8ca047-bd0b-4180-bd9e-94c0d26bf7c9")
+		)
+		(pin "4"
+			(uuid "c3866213-d3fc-45f8-b296-55a540c2f911")
+		)
+		(pin "3"
+			(uuid "56bc6bfa-98bb-4f5e-98e7-33862a1d1835")
+		)
+		(pin "3"
+			(uuid "9ee1239e-f787-4f6a-8f61-ff683e3c18ee")
+		)
+		(pin "4"
+			(uuid "36758b89-b1c7-41c3-834f-14dcb191abf0")
+		)
+		(pin "4"
+			(uuid "9421795c-8d18-4381-9c77-364962c7ad99")
 		)
 		(instances
 			(project "RedBox"
 				(path "/8764e35c-d0b3-49a9-b709-718d455b952b"
-					(reference "#PWR010")
+					(reference "U13")
 					(unit 1)
 				)
 			)
@@ -3662,7 +4130,7 @@
 	(symbol
 		(lib_name "SWITCH_1")
 		(lib_id "Simulation_SPICE:SWITCH")
-		(at 35.56 88.9 90)
+		(at 31.75 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3673,7 +4141,7 @@
 		(fields_autoplaced yes)
 		(uuid "4e48177f-2ecc-4e7d-9bd9-8dc75c67e64e")
 		(property "Reference" "S2"
-			(at 32.8929 86.36 0)
+			(at 29.0829 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3685,7 +4153,7 @@
 			)
 		)
 		(property "Value" "SWITCH_1"
-			(at 35.56 85.09 90)
+			(at 31.75 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3695,7 +4163,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 35.56 88.9 0)
+			(at 31.75 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3706,7 +4174,7 @@
 			)
 		)
 		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Switches"
-			(at 19.05 88.9 0)
+			(at 15.24 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3717,7 +4185,7 @@
 			)
 		)
 		(property "Description" "Voltage controlled switch symbol for simulation only"
-			(at 35.56 88.9 0)
+			(at 31.75 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3728,7 +4196,7 @@
 			)
 		)
 		(property "Sim.Device" "SW"
-			(at 35.56 88.9 0)
+			(at 31.75 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3739,7 +4207,7 @@
 			)
 		)
 		(property "Sim.Type" "V"
-			(at 35.56 88.9 0)
+			(at 31.75 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3750,7 +4218,7 @@
 			)
 		)
 		(property "Sim.Params" "thr=0 ron=1"
-			(at 37.9729 86.36 0)
+			(at 34.1629 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3762,7 +4230,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=no+ 2=no- 3=ctrl+ 4=ctrl-"
-			(at 21.59 88.9 0)
+			(at 17.78 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3789,7 +4257,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 52.07 91.44 90)
+		(at 49.53 66.04 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3800,7 +4268,7 @@
 		(fields_autoplaced yes)
 		(uuid "50519f5d-c96a-4230-89d0-c6347d4d5288")
 		(property "Reference" "#PWR09"
-			(at 55.88 91.44 0)
+			(at 53.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3811,7 +4279,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 46.99 91.44 0)
+			(at 44.45 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3822,7 +4290,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 91.44 0)
+			(at 49.53 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3833,7 +4301,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 91.44 0)
+			(at 49.53 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3844,7 +4312,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 52.07 91.44 0)
+			(at 49.53 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3867,8 +4335,97 @@
 		)
 	)
 	(symbol
+		(lib_id "Regulator_Switching:XL4015")
+		(at 62.23 179.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5479f462-3941-4469-bfa5-7829008dc50b")
+		(property "Reference" "U3"
+			(at 62.23 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Voltage Reader (4s)"
+			(at 62.23 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
+			(at 83.82 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.xlsemi.net/datasheet/XL4015%20datasheet-English.pdf"
+			(at 62.23 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "5A 180kHz 36V Buck DC to DC Converter"
+			(at 62.23 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "7d8cd2f4-47c7-47e4-b912-e0c6d058cbbb")
+		)
+		(pin "5"
+			(uuid "4dd365c8-b862-444b-89f0-c39f42ddfe76")
+		)
+		(pin "2"
+			(uuid "34ac5c1a-9dce-47bc-b770-91c800b472f6")
+		)
+		(pin "1"
+			(uuid "ab17e6b4-669b-40f0-b2aa-6d290a986e46")
+		)
+		(pin "4"
+			(uuid "63a7059a-fc70-4d28-8700-55751383b210")
+		)
+		(instances
+			(project "RedBox"
+				(path "/8764e35c-d0b3-49a9-b709-718d455b952b"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Motor:Motor_Servo")
-		(at 64.77 36.83 0)
+		(at 113.03 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3879,7 +4436,7 @@
 		(fields_autoplaced yes)
 		(uuid "58d9877b-968d-404b-a061-c69475570ea0")
 		(property "Reference" "M1"
-			(at 73.66 35.1268 0)
+			(at 121.92 122.7568 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3889,8 +4446,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Motor_Servo"
-			(at 73.66 37.6668 0)
+		(property "Value" "Motor_Servo (Fill)"
+			(at 121.92 125.2968 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3901,7 +4458,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 41.656 0)
+			(at 113.03 129.286 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3912,7 +4469,7 @@
 			)
 		)
 		(property "Datasheet" "http://forums.parallax.com/uploads/attachments/46831/74481.png"
-			(at 64.77 41.656 0)
+			(at 113.03 129.286 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3923,7 +4480,7 @@
 			)
 		)
 		(property "Description" "Servo Motor (Futaba, HiTec, JR connector)"
-			(at 64.77 36.83 0)
+			(at 113.03 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3954,7 +4511,7 @@
 	(symbol
 		(lib_name "LM2596S-3.3_1")
 		(lib_id "Regulator_Switching:LM2596S-3.3")
-		(at 59.69 162.56 0)
+		(at 62.23 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3965,7 +4522,7 @@
 		(fields_autoplaced yes)
 		(uuid "5a91bb5c-6688-409d-b488-c0f5e5d8503f")
 		(property "Reference" "U10"
-			(at 59.69 152.4 0)
+			(at 62.23 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3975,7 +4532,7 @@
 			)
 		)
 		(property "Value" "LM2596S"
-			(at 59.69 154.94 0)
+			(at 62.23 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3985,7 +4542,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
-			(at 60.96 168.91 0)
+			(at 63.5 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3998,7 +4555,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2596.pdf"
-			(at 59.69 162.56 0)
+			(at 62.23 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4009,7 +4566,7 @@
 			)
 		)
 		(property "Description" "3.3V 3A Step-Down Voltage Regulator, TO-263"
-			(at 59.69 162.56 0)
+			(at 62.23 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4041,150 +4598,8 @@
 		)
 	)
 	(symbol
-		(lib_name "Arduino_UNO_R2_1")
-		(lib_id "MCU_Module:Arduino_UNO_R2")
-		(at 209.55 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "90829b15-c51d-4792-8864-54ba59a5895f")
-		(property "Reference" "A2"
-			(at 210.82 97.155 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "Arduino_UNO_R2"
-			(at 262.89 120.0784 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 209.55 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 209.55 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "db19ad92-7d8f-48c5-b1b0-2dcb12d22a36")
-		)
-		(pin "0"
-			(uuid "aa39adf7-b8e0-4dcf-a9ff-71b323226807")
-		)
-		(pin "2"
-			(uuid "090192a0-37f8-4aa2-96e9-7d139936993e")
-		)
-		(pin "6"
-			(uuid "6e00c1b7-959f-41cf-9f68-a022e0937cc4")
-		)
-		(pin "1"
-			(uuid "eff25380-d548-41c8-8a99-89eda18639dd")
-		)
-		(pin "7"
-			(uuid "1b625559-5b16-434f-9793-e40c6cc76176")
-		)
-		(pin "8"
-			(uuid "a9129396-a1e3-48bd-8f82-de25a97b9d7d")
-		)
-		(pin "1"
-			(uuid "3d97f0d0-eac4-4953-848d-4df40a3f800e")
-		)
-		(pin "3"
-			(uuid "76e77da6-3d85-4af6-99ad-9a1bb3ec8c44")
-		)
-		(pin "5"
-			(uuid "63746122-f1a2-4820-8a74-28aae6ed61f4")
-		)
-		(pin "7"
-			(uuid "99da8433-7d23-416c-a647-bd54f0088f37")
-		)
-		(pin "9"
-			(uuid "28c2755e-4aaf-42d3-aabd-ceedec8c5277")
-		)
-		(pin "22"
-			(uuid "82b89af4-c4b5-4cff-951e-8b0eb5b71c7c")
-		)
-		(pin "4"
-			(uuid "3e6b4532-5800-404a-ab7b-94459d677aed")
-		)
-		(pin "2"
-			(uuid "35586018-3461-4a3a-9777-460117eea996")
-		)
-		(pin "0"
-			(uuid "3ec6ba45-9fb9-46cc-ae9b-ee9b292a2fa6")
-		)
-		(pin "3"
-			(uuid "5e33501c-591f-4899-b8f6-be97146ab2b0")
-		)
-		(pin "6"
-			(uuid "2b4bb809-4398-4283-aed0-53c9dece514f")
-		)
-		(pin "7"
-			(uuid "00a1343e-5ceb-48f3-b168-6a0696f79f9c")
-		)
-		(pin "23"
-			(uuid "76c7f8a7-ef67-4dde-ac3e-12e07978e40a")
-		)
-		(pin "52"
-			(uuid "765fc686-2292-4a31-9be9-f6eee2623c54")
-		)
-		(instances
-			(project "RedBox"
-				(path "/8764e35c-d0b3-49a9-b709-718d455b952b"
-					(reference "A2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+BATT")
-		(at 52.07 113.03 90)
+		(at 49.53 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4194,7 +4609,7 @@
 		(dnp no)
 		(uuid "95307afb-79b1-4c7c-ae25-9de7ec4eb6c0")
 		(property "Reference" "#PWR06"
-			(at 55.88 113.03 0)
+			(at 53.34 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4205,7 +4620,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 45.466 117.602 90)
+			(at 42.926 92.202 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4216,7 +4631,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 113.03 0)
+			(at 49.53 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4227,7 +4642,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 113.03 0)
+			(at 49.53 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4238,7 +4653,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 52.07 113.03 0)
+			(at 49.53 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4262,7 +4677,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 91.44 143.51 90)
+		(at 102.87 156.21 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4273,7 +4688,7 @@
 		(fields_autoplaced yes)
 		(uuid "9752967d-ca1b-4516-9da7-5c46245b9ca8")
 		(property "Reference" "#PWR014"
-			(at 95.25 143.51 0)
+			(at 106.68 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4284,7 +4699,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 86.36 143.51 0)
+			(at 97.79 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4295,7 +4710,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 143.51 0)
+			(at 102.87 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4306,7 +4721,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 143.51 0)
+			(at 102.87 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4317,7 +4732,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 91.44 143.51 0)
+			(at 102.87 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4340,88 +4755,9 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+BATT")
-		(at 54.61 143.51 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a69b6b60-8c36-423d-8030-357034e29ace")
-		(property "Reference" "#PWR011"
-			(at 58.42 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+BATT"
-			(at 49.53 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 54.61 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 54.61 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c026ab71-c39a-4b8a-9fb1-0fc6e31d655a")
-		)
-		(instances
-			(project "RedBox"
-				(path "/8764e35c-d0b3-49a9-b709-718d455b952b"
-					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "LM2596S-3.3_1")
 		(lib_id "Regulator_Switching:LM2596S-3.3")
-		(at 59.69 184.15 0)
+		(at 62.23 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4432,7 +4768,7 @@
 		(fields_autoplaced yes)
 		(uuid "b922c5f0-af05-4589-a26c-84eb1911678a")
 		(property "Reference" "U11"
-			(at 59.69 173.99 0)
+			(at 62.23 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4442,7 +4778,7 @@
 			)
 		)
 		(property "Value" "LM2596S"
-			(at 59.69 176.53 0)
+			(at 62.23 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4452,7 +4788,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
-			(at 60.96 190.5 0)
+			(at 63.5 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4465,7 +4801,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2596.pdf"
-			(at 59.69 184.15 0)
+			(at 62.23 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4476,7 +4812,7 @@
 			)
 		)
 		(property "Description" "3.3V 3A Step-Down Voltage Regulator, TO-263"
-			(at 59.69 184.15 0)
+			(at 62.23 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4508,8 +4844,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Analog_ADC:HX711")
-		(at 252.73 48.26 0)
+		(lib_id "power:+BATT")
+		(at 52.07 181.61 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4518,132 +4854,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d1bfe218-a89d-4f4d-aecf-71f35052a3a8")
-		(property "Reference" "U3"
-			(at 254.8733 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "HX711"
-			(at 254.8733 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
-			(at 256.54 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://web.archive.org/web/20220615044707/https://akizukidenshi.com/download/ds/avia/hx711.pdf"
-			(at 256.54 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "24-bit Analog-to-Digital Converter (ADC) for Weight Scales, SOIC-16 (SOP-16)"
-			(at 252.73 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "c5c051d0-4513-4a16-ab6e-3438fd461b80")
-		)
-		(pin "1"
-			(uuid "c7e0e2d3-7b92-4a1c-bc55-137a13cb47d1")
-		)
-		(pin "2"
-			(uuid "4fc39b72-6ac8-402a-adbe-8a3391a61a43")
-		)
-		(pin "16"
-			(uuid "e8f0a7b5-6d9d-4b3a-8165-03240edf8b4f")
-		)
-		(pin "15"
-			(uuid "fd43613a-d72f-4e3d-88d2-59f5628f5c19")
-		)
-		(pin "5"
-			(uuid "4f91f4de-13f1-4287-9f91-4bbf339dd883")
-		)
-		(pin "12"
-			(uuid "17aac1e2-23ac-405e-8447-0dd73fd59e21")
-		)
-		(pin "14"
-			(uuid "933b7c71-9d60-4ece-b530-249dc0280e36")
-		)
-		(pin "4"
-			(uuid "b21a1a9f-7ef6-4d5e-97ac-f8f1e010da00")
-		)
-		(pin "8"
-			(uuid "5e235acc-a93b-4b57-b0f6-ae1bc1050eb6")
-		)
-		(pin "9"
-			(uuid "7b28815f-f7c7-4b55-b4f6-9f0444b1ac45")
-		)
-		(pin "10"
-			(uuid "f1cebd00-11af-47bf-8834-bf0595ee6960")
-		)
-		(pin "6"
-			(uuid "7a479905-5f39-48f7-9f25-7bf8c6e452e9")
-		)
-		(pin "7"
-			(uuid "e0407026-52b7-4449-b326-3d0b143816cb")
-		)
-		(pin "11"
-			(uuid "eef885ed-51c5-48bb-88ca-57047c7c84fc")
-		)
-		(pin "13"
-			(uuid "5ef93c75-ce4d-46d3-8e3c-96861751a396")
-		)
-		(instances
-			(project "RedBox"
-				(path "/8764e35c-d0b3-49a9-b709-718d455b952b"
-					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+BATT")
-		(at 55.88 186.69 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d532bede-0ad6-4910-913c-ab403f2c5943")
-		(property "Reference" "#PWR08"
-			(at 59.69 186.69 0)
+		(uuid "bf8170bd-bfb2-4793-a1ec-539e3a042fcf")
+		(property "Reference" "#PWR015"
+			(at 55.88 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4654,7 +4867,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 49.276 191.262 90)
+			(at 46.99 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4665,7 +4878,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 186.69 0)
+			(at 52.07 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4676,7 +4889,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 186.69 0)
+			(at 52.07 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4687,7 +4900,181 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 55.88 186.69 0)
+			(at 52.07 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "274e394b-7ec9-425b-a885-38808bdd1a8d")
+		)
+		(instances
+			(project "RedBox"
+				(path "/8764e35c-d0b3-49a9-b709-718d455b952b"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Relay_SPDT_2")
+		(lib_id "Relay:Relay_SPDT")
+		(at 87.63 25.4 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c4a3ec27-8260-4e2b-a06b-b6bd814db36d")
+		(property "Reference" "yhg2"
+			(at 102.87 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 100.33 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 87.63 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 87.63 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "COM"
+			(uuid "89469c7a-aeac-4ec6-8b06-8dda0073a5a1")
+		)
+		(pin "NC"
+			(uuid "ac1c7878-e4fc-438e-89e2-028b4390e4fa")
+		)
+		(pin "VCC"
+			(uuid "bc15c074-10ee-4409-ad1c-72ae59c9076c")
+		)
+		(pin "GND"
+			(uuid "1234f331-8af1-44b2-85b1-d2c6e11b5a4f")
+		)
+		(pin "NO"
+			(uuid "94b87694-a068-4be3-9dad-4c9fb78ea85f")
+		)
+		(pin "Signal"
+			(uuid "8a12e16d-6329-41e9-83b5-8b6b0ccea4e0")
+		)
+		(instances
+			(project "RedBox"
+				(path "/8764e35c-d0b3-49a9-b709-718d455b952b"
+					(reference "yhg2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+BATT")
+		(at 49.53 147.32 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d532bede-0ad6-4910-913c-ab403f2c5943")
+		(property "Reference" "#PWR08"
+			(at 53.34 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+BATT"
+			(at 42.926 151.892 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 49.53 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4711,7 +5098,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 143.51 62.23 0)
+		(at 252.73 21.59 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4722,29 +5109,27 @@
 		(fields_autoplaced yes)
 		(uuid "da423c93-e00b-4472-9576-c51d6310d174")
 		(property "Reference" "J3"
-			(at 146.05 62.2299 0)
+			(at 254 15.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "Transcell BSA-100"
-			(at 146.05 64.7699 0)
+			(at 254 17.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 143.51 62.23 0)
+			(at 252.73 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4755,7 +5140,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 62.23 0)
+			(at 252.73 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4766,7 +5151,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 143.51 62.23 0)
+			(at 252.73 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4798,97 +5183,8 @@
 		)
 	)
 	(symbol
-		(lib_name "LM2596S-3.3_1")
-		(lib_id "Regulator_Switching:LM2596S-3.3")
-		(at 114.3 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "db1a41bf-2c0b-414f-8040-8c041091f467")
-		(property "Reference" "U8"
-			(at 114.3 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM2596S"
-			(at 114.3 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
-			(at 115.57 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2596.pdf"
-			(at 114.3 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3.3V 3A Step-Down Voltage Regulator, TO-263"
-			(at 114.3 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "da4b9de0-be7a-481b-9bf3-a1e823a73fa9")
-		)
-		(pin "2"
-			(uuid "ea7f3334-58bf-4a24-ae11-bfa1be7b95ec")
-		)
-		(pin "5"
-			(uuid "633ad92d-4abe-47aa-8c09-189d0e24d750")
-		)
-		(pin "1"
-			(uuid "d6d7bf04-0430-44b2-ad86-994ce0253abc")
-		)
-		(instances
-			(project "RedBox"
-				(path "/8764e35c-d0b3-49a9-b709-718d455b952b"
-					(reference "U8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Motor:Motor_Servo")
-		(at 64.77 52.07 0)
+		(at 113.03 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4899,7 +5195,7 @@
 		(fields_autoplaced yes)
 		(uuid "e056c47d-94a5-43f2-afbb-1e43446162aa")
 		(property "Reference" "M2"
-			(at 73.66 50.3668 0)
+			(at 121.92 104.9768 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4909,8 +5205,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Motor_Servo"
-			(at 73.66 52.9068 0)
+		(property "Value" "Motor_Servo (Purge)"
+			(at 121.92 107.5168 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4921,7 +5217,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 56.896 0)
+			(at 113.03 111.506 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4932,7 +5228,7 @@
 			)
 		)
 		(property "Datasheet" "http://forums.parallax.com/uploads/attachments/46831/74481.png"
-			(at 64.77 56.896 0)
+			(at 113.03 111.506 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4943,7 +5239,7 @@
 			)
 		)
 		(property "Description" "Servo Motor (Futaba, HiTec, JR connector)"
-			(at 64.77 52.07 0)
+			(at 113.03 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4973,7 +5269,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 55.88 165.1 90)
+		(at 49.53 124.46 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4984,7 +5280,7 @@
 		(fields_autoplaced yes)
 		(uuid "e3c12312-d2ca-493a-8cdc-9aa06d840286")
 		(property "Reference" "#PWR012"
-			(at 59.69 165.1 0)
+			(at 53.34 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4995,7 +5291,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 50.8 165.1 0)
+			(at 44.45 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5006,7 +5302,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 165.1 0)
+			(at 49.53 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5017,7 +5313,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 165.1 0)
+			(at 49.53 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5028,7 +5324,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 55.88 165.1 0)
+			(at 49.53 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5052,7 +5348,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 26.67 88.9 90)
+		(at 22.86 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5062,7 +5358,7 @@
 		(dnp no)
 		(uuid "eadb76cb-63ec-4915-b686-b8aa22431116")
 		(property "Reference" "#PWR01"
-			(at 30.48 88.9 0)
+			(at 26.67 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5073,7 +5369,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 22.86 92.202 0)
+			(at 19.05 101.092 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5084,7 +5380,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 26.67 88.9 0)
+			(at 22.86 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5095,7 +5391,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 88.9 0)
+			(at 22.86 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5106,7 +5402,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 26.67 88.9 0)
+			(at 22.86 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5130,7 +5426,7 @@
 	)
 	(symbol
 		(lib_id "Motor:Motor_Servo")
-		(at 104.14 52.07 0)
+		(at 113.03 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5141,7 +5437,7 @@
 		(fields_autoplaced yes)
 		(uuid "eaf94c40-2ea0-4976-a458-5aadb684cbe3")
 		(property "Reference" "M4"
-			(at 113.03 50.3668 0)
+			(at 121.92 85.9268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5151,8 +5447,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Motor_Servo"
-			(at 113.03 52.9068 0)
+		(property "Value" "Motor_Servo (QD)"
+			(at 121.92 88.4668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5163,7 +5459,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 56.896 0)
+			(at 113.03 92.456 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5174,7 +5470,7 @@
 			)
 		)
 		(property "Datasheet" "http://forums.parallax.com/uploads/attachments/46831/74481.png"
-			(at 104.14 56.896 0)
+			(at 113.03 92.456 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5185,7 +5481,7 @@
 			)
 		)
 		(property "Description" "Servo Motor (Futaba, HiTec, JR connector)"
-			(at 104.14 52.07 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5216,7 +5512,7 @@
 	(symbol
 		(lib_name "LM2596S-3.3_1")
 		(lib_id "Regulator_Switching:LM2596S-3.3")
-		(at 64.77 88.9 0)
+		(at 62.23 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5227,7 +5523,7 @@
 		(fields_autoplaced yes)
 		(uuid "edf2f822-a030-40cb-b823-f294f41b1621")
 		(property "Reference" "U6"
-			(at 64.77 78.74 0)
+			(at 62.23 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5237,7 +5533,7 @@
 			)
 		)
 		(property "Value" "LM2596S"
-			(at 64.77 81.28 0)
+			(at 62.23 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5247,7 +5543,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
-			(at 66.04 95.25 0)
+			(at 63.5 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5260,7 +5556,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2596.pdf"
-			(at 64.77 88.9 0)
+			(at 62.23 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5271,7 +5567,7 @@
 			)
 		)
 		(property "Description" "3.3V 3A Step-Down Voltage Regulator, TO-263"
-			(at 64.77 88.9 0)
+			(at 62.23 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5304,7 +5600,7 @@
 	)
 	(symbol
 		(lib_id "Motor:Motor_Servo")
-		(at 143.51 36.83 0)
+		(at 113.03 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5315,7 +5611,7 @@
 		(fields_autoplaced yes)
 		(uuid "f280eb3c-fb0e-4ba6-a155-e4dd5a344ec4")
 		(property "Reference" "M5"
-			(at 152.4 35.1268 0)
+			(at 121.92 64.3368 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5325,8 +5621,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Motor_Servo"
-			(at 152.4 37.6668 0)
+		(property "Value" "Motor_Servo (Rock.Ox)"
+			(at 121.92 66.8768 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5337,7 +5633,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 143.51 41.656 0)
+			(at 113.03 70.866 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5348,7 +5644,7 @@
 			)
 		)
 		(property "Datasheet" "http://forums.parallax.com/uploads/attachments/46831/74481.png"
-			(at 143.51 41.656 0)
+			(at 113.03 70.866 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5359,7 +5655,7 @@
 			)
 		)
 		(property "Description" "Servo Motor (Futaba, HiTec, JR connector)"
-			(at 143.51 36.83 0)
+			(at 113.03 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5388,8 +5684,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Motor:Motor_Servo")
-		(at 104.14 36.83 0)
+		(lib_name "Conn_01x04_2")
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 123.19 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5398,9 +5695,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ffc28438-5df3-4c45-8159-8114e141b824")
-		(property "Reference" "M3"
-			(at 113.03 35.1268 0)
+		(uuid "f467cdb1-acd8-4271-a060-7e6b733823de")
+		(property "Reference" "J2"
+			(at 125.73 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5410,8 +5707,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Motor_Servo"
-			(at 113.03 37.6668 0)
+		(property "Value" "Pressure Transducer"
+			(at 125.73 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5422,7 +5719,314 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 41.656 0)
+			(at 123.19 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 123.19 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "VCC"
+			(uuid "3fea3554-2c97-4fe6-ad3a-cbf4e1922ac3")
+		)
+		(pin "GND"
+			(uuid "d1626e85-dfad-40dc-8f0c-2cbdb93e0d6d")
+		)
+		(pin "Signal"
+			(uuid "e60faa64-3d31-44e6-95f9-8e71468a828e")
+		)
+		(instances
+			(project "RedBox"
+				(path "/8764e35c-d0b3-49a9-b709-718d455b952b"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Arduino_UNO_R2_1")
+		(lib_id "MCU_Module:Arduino_UNO_R2")
+		(at 205.74 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa89cd6a-507d-420b-968c-4cb9256cb97c")
+		(property "Reference" "A2"
+			(at 199.39 93.345 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "Arduino_UNO_R2"
+			(at 260.35 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "0"
+			(uuid "e94483c7-dc41-4622-80a4-f6c7c2c2c13e")
+		)
+		(pin "1"
+			(uuid "c6f438d0-34e7-4ace-84c7-41fbf98a569b")
+		)
+		(pin "1"
+			(uuid "1a9a2fdf-597f-44a5-909a-861080286f19")
+		)
+		(pin "2"
+			(uuid "8f38eaec-e979-4b6a-8edc-20f58159edea")
+		)
+		(pin "3"
+			(uuid "ec0d3685-0228-45a0-8e5d-0ef8a36bd529")
+		)
+		(pin "23"
+			(uuid "727defe0-d5e6-4815-aa1c-ac71a4abd33c")
+		)
+		(pin "2"
+			(uuid "07439d95-bcca-45e7-a4e2-a3819c85a8c6")
+		)
+		(pin "7"
+			(uuid "5c7f3eed-00fd-4a7f-a497-0a48e4ac5561")
+		)
+		(pin "4"
+			(uuid "6d8eda09-3927-4399-9880-bfe3c742c951")
+		)
+		(pin "6"
+			(uuid "12d1c8bc-4741-4f84-ac89-f6982152f8c0")
+		)
+		(pin "6"
+			(uuid "9fa1f1ba-207a-4c1b-ab07-f28b802631dc")
+		)
+		(pin "3"
+			(uuid "97db1f7a-5fa2-4e83-82ba-a506b48a768d")
+		)
+		(pin "7"
+			(uuid "d192bcb3-4869-4ebf-93b8-e405099e0cde")
+		)
+		(pin "7"
+			(uuid "0eed345a-17aa-4323-af2e-f6e4e3d5c348")
+		)
+		(pin "4"
+			(uuid "ed55ae7d-9162-440f-93f9-ad653b86029d")
+		)
+		(pin "5"
+			(uuid "0b145fa0-7801-4ce4-a942-fca3fad4ad85")
+		)
+		(pin "8"
+			(uuid "c1ba3e1d-1d4c-472a-9afd-8dea4250ecd2")
+		)
+		(pin "9"
+			(uuid "507e151e-e36d-426b-a64b-98eacf227ff5")
+		)
+		(pin "22"
+			(uuid "7b3d61e8-a493-42f3-9e0a-6516d8616203")
+		)
+		(pin "52"
+			(uuid "62c0e0d9-dc18-48e0-85ec-4682d09b0efb")
+		)
+		(instances
+			(project "RedBox"
+				(path "/8764e35c-d0b3-49a9-b709-718d455b952b"
+					(reference "A2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Conn_01x04_1")
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 147.32 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fc1ce07c-814e-47e6-a5e6-958be869736c")
+		(property "Reference" "J1"
+			(at 149.86 24.1299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Igniter"
+			(at 149.86 26.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 147.32 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "GND"
+			(uuid "03f11803-bf27-418b-a5ec-6f0095039b99")
+		)
+		(pin "VCC"
+			(uuid "7b5fa922-6773-4d1d-b1ff-7cec6addc35a")
+		)
+		(instances
+			(project "RedBox"
+				(path "/8764e35c-d0b3-49a9-b709-718d455b952b"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Motor:Motor_Servo")
+		(at 113.03 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ffc28438-5df3-4c45-8159-8114e141b824")
+		(property "Reference" "M3"
+			(at 121.92 45.2868 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Motor_Servo (Rock.Fuel)"
+			(at 121.92 47.8268 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 51.816 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5433,7 +6037,7 @@
 			)
 		)
 		(property "Datasheet" "http://forums.parallax.com/uploads/attachments/46831/74481.png"
-			(at 104.14 41.656 0)
+			(at 113.03 51.816 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5444,7 +6048,7 @@
 			)
 		)
 		(property "Description" "Servo Motor (Futaba, HiTec, JR connector)"
-			(at 104.14 36.83 0)
+			(at 113.03 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
