@@ -3106,6 +3106,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 152.4) (xy 140.97 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87f2b58f-cc24-4faa-be12-c67c355d8b6e")
+	)
+	(wire
+		(pts
 			(xy 265.43 128.27) (xy 265.43 137.16)
 		)
 		(stroke
@@ -3394,7 +3404,7 @@
 		)
 		(uuid "fdcacf94-c1a6-43d5-a998-29048e728b9a")
 	)
-	(label "RADIO_RESET"
+	(label "RADIO_RST"
 		(at 158.75 38.1 0)
 		(effects
 			(font
@@ -3544,7 +3554,7 @@
 		)
 		(uuid "481cd51d-b1dc-41ce-bfec-d2103e75ae13")
 	)
-	(label "RADIO_RESET"
+	(label "RADIO_RST"
 		(at 124.46 147.32 0)
 		(effects
 			(font
@@ -3574,7 +3584,7 @@
 		)
 		(uuid "60178f0e-24c9-444b-9869-e3257cfb241d")
 	)
-	(label "SPI_DIO0"
+	(label "RADIO_G0"
 		(at 158.75 25.4 0)
 		(effects
 			(font
@@ -3644,7 +3654,7 @@
 		)
 		(uuid "7db37c4e-f101-4c4f-b87c-913386bb8b5a")
 	)
-	(label "RADIO_DIO0"
+	(label "RADIO_G0"
 		(at 124.46 144.78 0)
 		(effects
 			(font
